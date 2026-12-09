@@ -1,58 +1,267 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MansuetoPaiva</title>
+    <title>Mansueto Paiva · Desenvolvedor Web</title>
+    <meta name="description"
+        content="Portfólio de Mansueto Paiva: técnico em radiologia que virou desenvolvedor. FitWay, Hub Corretoras e outros projetos.">
+    <meta name="theme-color" content="#07090c">
+    <meta property="og:title" content="Mansueto Paiva · Desenvolvedor Web">
+    <meta property="og:description" content="Da radiologia ao código. Veja os projetos que construí.">
+    <meta property="og:image"
+        content="https://github.com/MansuetoPaiva/MansuetoPaiva/assets/133207241/a5e89925-8227-40fd-8bf6-0f51b334bba5">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <main class="container">
-        <div class="card">
-            <h1>Minhas redes sociais</h1>
-            <section>
-                <h2>Quem sou eu?</h2>
-                <img id="img_redonda"
-                    src="https://github.com/MansuetoPaiva/MansuetoPaiva/assets/133207241/a5e89925-8227-40fd-8bf6-0f51b334bba5"
-                    alt="Foto do mansueto">
-                <p>Meu nome é <strong>Mansueto Paiva</strong>, tenho 27 anos, sou técnico em Radiologia e estou migrando
-                    para o ramo da programação.</p>
-            </section>
-            <section>
-                <h2>Como falar comigo?</h2>
-                <ul>
-                    <li>
-                        <img src="https://github.com/MansuetoPaiva/MansuetoPaiva/assets/133207241/5e9d33f1-ecfe-44d3-8220-73c832b19254"
-                            alt="icone instagram">
-                        <a href="https://www.instagram.com/mansuetopaiva_/" target="_blank"
-                            rel="noopener noreferrer">/mansuetopaiva_</a>
-                        Me segue lá no instagram
-                    </li>
-                    <li>
-                        <img src="https://github.com/MansuetoPaiva/MansuetoPaiva/assets/133207241/c3e6c3f0-8cc3-418b-816f-3b17a2592b31"
-                            alt="icone facebooke">
-                        <a href="https://www.facebook.com/Mansueto.paiva1" target="_blank"
-                            rel="noopener noreferrer">/mansueto.paiva1</a>
-                        Me acompanha lá no Facebook
-                    </li>
-                    <li>
-                        <img src="https://github.com/MansuetoPaiva/MansuetoPaiva/assets/133207241/b1db99c3-a5a4-4e17-8cfb-259d9676366e"
-                            alt="icone linkedin">
-                        <a href="https://www.linkedin.com/in/mansueto-paiva-692463264/" target="_blank"
-                            rel="noopener noreferrer">/mansuetopaiva</a> Me adiciona lá no LinkedIn
-                    </li>
-                    <li>
-                        <a href="https://github.com/MansuetoPaiva" target="_blank">/mansuetopaiva</a>Me segue lá no
-                        Github
-                    </li>
-                </ul>
-            </section>
+    <div class="progress" aria-hidden="true"><span></span></div>
+
+    <header class="topbar">
+        <a href="#inicio" class="brand">MP<span>.</span></a>
+        <nav>
+            <a href="#projetos">Projetos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ============ HERO ============ -->
+        <section class="hero" id="inicio">
+            <div class="hero-grid" aria-hidden="true"></div>
+            <p class="eyebrow mono">// técnico em radiologia → desenvolvedor web</p>
+
+            <div class="xray" id="xray">
+                <h1 class="xray-layer xray-skin">Mansueto<br>Paiva</h1>
+                <div class="xray-layer xray-bone mono" aria-hidden="true">
+                    <span>&lt;Mansueto</span><br><span>Paiva /&gt;</span>
+                </div>
+                <div class="xray-lens" aria-hidden="true"></div>
+            </div>
+
+            <p class="hero-lead">Passei anos enxergando <em>por dentro</em> das pessoas.
+                Hoje construo sites e sistemas de ponta a ponta.</p>
+            <p class="hint mono" aria-hidden="true"><span class="hint-touch">Arraste o dedo</span><span
+                    class="hint-mouse">Passe o mouse</span> sobre o nome · role para ver os projetos ↓</p>
+        </section>
+
+        <!-- ============ PROJETOS ============ -->
+        <div id="projetos" class="projects-intro">
+            <p class="mono eyebrow">/projetos</p>
+            <h2>Coisas que eu<br><span class="outline">construí</span>.</h2>
         </div>
 
+        <!-- FitWay -->
+        <section class="scene" data-theme="fitway" aria-labelledby="t-fitway">
+            <div class="stage">
+                <div class="bigword" aria-hidden="true">FITWAY</div>
 
+                <div class="device phone" aria-hidden="true">
+                    <div class="piece fw-logo" style="--x:-300;--y:-330;--r:-24;--d:0">
+                        <img src="img/fitway/logo.webp" alt="" width="600" height="308">
+                    </div>
+                    <div class="phone-frame">
+                        <div class="piece shot" style="--x:380;--y:-200;--r:28;--d:.24;--i:3">
+                            <img src="img/fitway/perfil.webp" alt="" loading="lazy" width="420" height="808"></div>
+                        <div class="piece shot" style="--x:-420;--y:180;--r:-26;--d:.16;--i:2">
+                            <img src="img/fitway/resultados.webp" alt="" loading="lazy" width="420" height="795"></div>
+                        <div class="piece shot" style="--x:400;--y:260;--r:-18;--d:.08;--i:1">
+                            <img src="img/fitway/exercicios.webp" alt="" loading="lazy" width="420" height="799"></div>
+                        <div class="piece shot" style="--x:-360;--y:-160;--r:20;--d:0;--i:0">
+                            <img src="img/fitway/treinos.webp" alt="" width="420" height="728"></div>
+                    </div>
+                    <p class="fw-caption mono" aria-live="off"><span>Treinos</span><span>Exercícios</span><span>Resultados</span><span>Perfil</span></p>
+                </div>
+
+                <article class="info">
+                    <p class="mono tag">01 · App web full-stack</p>
+                    <h3 id="t-fitway">FitWay</h3>
+                    <p>App de treino com login, check-in diário, gráfico de frequência e ranking entre amigos. Lê o
+                        PDF do treino e mostra a foto de cada exercício. Também gera um plano de 8 semanas com IA,
+                        cobrado via Pix ou cartão.</p>
+                    <ul class="chips">
+                        <li>JavaScript</li>
+                        <li>Vercel Functions</li>
+                        <li>PostgreSQL (Neon)</li>
+                        <li>API da Anthropic</li>
+                        <li>Playwright</li>
+                    </ul>
+                    <div class="links">
+                        <a class="btn" href="https://github.com/mansuetopaiva/FitWay" target="_blank"
+                            rel="noopener noreferrer">Ver código ↗</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Hub Corretoras -->
+        <section class="scene" data-theme="hub" aria-labelledby="t-hub">
+            <div class="stage">
+                <div class="bigword" aria-hidden="true">HUB</div>
+
+                <div class="device tenants" aria-hidden="true">
+                    <div class="piece hub-logo" style="--x:-200;--y:-300;--r:-30;--d:0">
+                        <span class="hub-mark">H</span><span><b>Hub</b><small>Corretoras</small></span>
+                    </div>
+
+                    <div class="piece tenant t1" style="--x:-460;--y:-120;--r:-28;--d:.06;--c:#1f3a93">
+                        <div class="t-head"><i>CA</i><span>Visão geral</span><u></u></div>
+                        <div class="t-body"><nav><s></s><s></s><s></s><s></s></nav>
+                            <div><small>CORRETORA AURORA</small><b>Clientes</b>
+                                <p><em></em><em></em><em></em></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="piece tenant t2" style="--x:480;--y:-200;--r:24;--d:.14;--c:#137a63">
+                        <div class="t-head"><i>VP</i><span>Visão geral</span><u></u></div>
+                        <div class="t-body"><nav><s></s><s></s><s></s><s></s></nav>
+                            <div><small>VIDA PLENA SEGUROS</small><b>Clientes</b>
+                                <p><em></em><em></em><em></em></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="piece tenant t3" style="--x:-80;--y:420;--r:-16;--d:.22;--c:#b89255">
+                        <div class="t-head"><i>PS</i><span>Visão geral</span><u></u></div>
+                        <div class="t-body"><nav><s></s><s></s><s></s><s></s></nav>
+                            <div><small>PRIME SAÚDE</small><b>Clientes</b>
+                                <p><em><small>Ativos</small><strong data-count="248">0</strong></em><em><small>Propostas</small><strong data-count="37">0</strong></em><em><small>Planos</small><strong data-count="12">0</strong></em></p>
+                                <button tabindex="-1">Novo cliente</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <article class="info">
+                    <p class="mono tag">02 · Plataforma SaaS</p>
+                    <h3 id="t-hub">Hub Corretoras</h3>
+                    <p>Plataforma de gestão para corretoras de planos de saúde e seguros. Cada corretora ganha um
+                        ambiente próprio, com endereço, cores e logo dela. Lá dentro ficam a carteira de clientes PF e
+                        PJ, a equipe com permissões, os documentos protegidos, o financeiro e os relatórios.</p>
+                    <ul class="chips">
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Node.js / Express</li>
+                        <li>PostgreSQL</li>
+                        <li>Multi-tenant</li>
+                    </ul>
+                    <div class="links">
+                        <a class="btn" href="https://flow-corretagem-front.vercel.app" target="_blank"
+                            rel="noopener noreferrer">Ver projeto ↗</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- IMC -->
+        <section class="scene" data-theme="imc" aria-labelledby="t-imc">
+            <div class="stage">
+                <div class="bigword" aria-hidden="true">IMC</div>
+
+                <div class="device card-imc">
+                    <div class="piece" style="--x:-280;--y:-240;--r:-40;--d:0">
+                        <p class="imc-title">Calculadora · IMC</p>
+                    </div>
+                    <div class="piece" style="--x:300;--y:-120;--r:30;--d:.06">
+                        <label>Nome<input id="imc-nome" type="text" placeholder="Seu nome" autocomplete="off"></label>
+                    </div>
+                    <div class="piece" style="--x:-320;--y:60;--r:-24;--d:.12">
+                        <label>Altura (m)<input id="imc-altura" type="number" step="0.01" min="0.5" max="2.6"
+                                placeholder="1,75" inputmode="decimal"></label>
+                    </div>
+                    <div class="piece" style="--x:280;--y:160;--r:20;--d:.18">
+                        <label>Peso (kg)<input id="imc-peso" type="number" step="0.1" min="10" max="400"
+                                placeholder="72" inputmode="decimal"></label>
+                    </div>
+                    <div class="piece" style="--x:0;--y:320;--r:-10;--d:.24">
+                        <button id="imc-calc" type="button">Calcular</button>
+                    </div>
+                    <div class="piece" style="--x:-100;--y:400;--r:15;--d:.3">
+                        <p id="imc-res" class="imc-res" aria-live="polite">Teste aqui mesmo 👆</p>
+                    </div>
+                </div>
+
+                <article class="info">
+                    <p class="mono tag">03 · Meu começo</p>
+                    <h3 id="t-imc">Calculadora de IMC</h3>
+                    <p>Um dos meus primeiros projetos: HTML, CSS e JavaScript para calcular o índice de massa
+                        corporal e dar a classificação. Foi aqui que juntei saúde e código pela primeira vez. Dá pra
+                        testar a calculadora aí ao lado.</p>
+                    <ul class="chips">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <div class="links">
+                        <a class="btn" href="https://mansuetopaiva.github.io/Calcular-IMC/" target="_blank"
+                            rel="noopener noreferrer">Ver projeto ↗</a>
+                        <a class="btn ghost" href="https://github.com/mansuetopaiva/Calcular-IMC" target="_blank"
+                            rel="noopener noreferrer">Código</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ SOBRE ============ -->
+        <section class="about" id="sobre">
+            <div class="about-photo reveal">
+                <img src="https://github.com/MansuetoPaiva/MansuetoPaiva/assets/133207241/a5e89925-8227-40fd-8bf6-0f51b334bba5"
+                    alt="Foto de Mansueto Paiva" loading="lazy">
+                <span class="scanline" aria-hidden="true"></span>
+            </div>
+            <div class="about-text">
+                <p class="mono eyebrow reveal">/sobre</p>
+                <h2 class="reveal">Da radiologia<br>ao <span class="accent">código</span>.</h2>
+                <p class="reveal">Sou <strong>Mansueto Paiva</strong>, técnico em radiologia. Troquei as imagens de raio-X pelo
+                    desenvolvimento web e hoje construo produtos completos: interface, API, banco de dados, pagamentos
+                    e integração com IA.</p>
+                <p class="reveal">Da área da saúde trouxe o cuidado com os detalhes, com quem vai usar o sistema e com
+                    os dados das pessoas.</p>
+
+                <ol class="timeline">
+                    <li class="reveal"><span class="mono">antes</span>Técnico em Radiologia</li>
+                    <li class="reveal"><span class="mono">início</span>HTML, CSS e JavaScript · Calculadora de IMC</li>
+                    <li class="reveal"><span class="mono">depois</span>React, TypeScript, Node.js e PostgreSQL</li>
+                    <li class="reveal"><span class="mono">hoje</span>FitWay e Hub Corretoras</li>
+                </ol>
+            </div>
+        </section>
+
+        <div class="marquee" aria-label="Tecnologias">
+            <div class="marquee-track mono">
+                <span>JavaScript</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Vite</span><span>Vercel</span><span>HTML</span><span>CSS</span><span>Playwright</span><span>Git</span>
+                <span>JavaScript</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Vite</span><span>Vercel</span><span>HTML</span><span>CSS</span><span>Playwright</span><span>Git</span>
+            </div>
+        </div>
+
+        <!-- ============ CONTATO ============ -->
+        <section class="contact" id="contato">
+            <p class="mono eyebrow reveal">/contato</p>
+            <h2 class="reveal">Bora construir<br>o <span class="accent">próximo</span>?</h2>
+            <ul class="socials">
+                <li class="reveal"><a href="https://www.linkedin.com/in/mansueto-paiva-692463264/" target="_blank"
+                        rel="noopener noreferrer"><span>LinkedIn</span><i>↗</i></a></li>
+                <li class="reveal"><a href="https://github.com/MansuetoPaiva" target="_blank"
+                        rel="noopener noreferrer"><span>GitHub</span><i>↗</i></a></li>
+                <li class="reveal"><a href="https://www.instagram.com/mansuetopaiva_/" target="_blank"
+                        rel="noopener noreferrer"><span>Instagram</span><i>↗</i></a></li>
+                <li class="reveal"><a href="https://www.facebook.com/Mansueto.paiva1" target="_blank"
+                        rel="noopener noreferrer"><span>Facebook</span><i>↗</i></a></li>
+            </ul>
+        </section>
     </main>
+
+    <footer class="footer mono">© <span id="ano">2026</span> Mansueto Paiva · da radiologia ao código</footer>
+
+    <script src="js/main.js" defer></script>
 </body>
 
 </html>

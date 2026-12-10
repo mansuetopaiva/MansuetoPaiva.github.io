@@ -1016,9 +1016,10 @@ a {
 .contact-cards {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
     gap: 16px;
     margin-top: 40px;
+    max-width: 920px;
 }
 
 .cc {
@@ -1044,6 +1045,10 @@ a {
 
 .cc-insta {
     --c: #ff4fa3;
+}
+
+.cc-sf {
+    --c: #22e3ff;
 }
 
 .cc-whats {

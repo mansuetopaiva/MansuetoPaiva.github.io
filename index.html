@@ -4,18 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mansueto Paiva · Desenvolvedor Web</title>
+    <title>Mansueto Paiva · Sites.Flow</title>
     <meta name="description"
-        content="Portfólio de Mansueto Paiva: técnico em radiologia que virou desenvolvedor. FitWay, Hub Corretoras e outros projetos.">
-    <meta name="theme-color" content="#07090c">
-    <meta property="og:title" content="Mansueto Paiva · Desenvolvedor Web">
-    <meta property="og:description" content="Da radiologia ao código. Veja os projetos que construí.">
+        content="Portfólio de Mansueto Paiva, desenvolvedor full stack em Fortaleza e criador da Sites.Flow. FitWay, Hub Corretoras e outros projetos.">
+    <meta name="theme-color" content="#040b24">
+    <meta property="og:title" content="Mansueto Paiva · Sites.Flow">
+    <meta property="og:description" content="Desenvolvedor full stack em Fortaleza. Veja os projetos que construí.">
     <meta property="og:image"
-        content="https://github.com/MansuetoPaiva/MansuetoPaiva/assets/133207241/a5e89925-8227-40fd-8bf6-0f51b334bba5">
+        content="https://mansuetopaiva.github.io/img/mansueto.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800;1,900&family=JetBrains+Mono:wght@400;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -24,7 +24,7 @@
     <div class="progress" aria-hidden="true"><span></span></div>
 
     <header class="topbar">
-        <a href="#inicio" class="brand">MP<span>.</span></a>
+        <a href="#inicio" class="brand" aria-label="Sites.Flow, início"><span class="sf-icon" aria-hidden="true">&lt;/&gt;</span><span class="sf-word">Sites<i>.Flow</i></span></a>
         <nav>
             <a href="#projetos">Projetos</a>
             <a href="#sobre">Sobre</a>
@@ -35,27 +35,37 @@
     <main>
         <!-- ============ HERO ============ -->
         <section class="hero" id="inicio">
-            <div class="hero-grid" aria-hidden="true"></div>
-            <p class="eyebrow mono">// técnico em radiologia → desenvolvedor web</p>
+            <div class="hero-bg" aria-hidden="true"><i class="wave w1"></i><i class="wave w2"></i><i class="dots"></i></div>
 
-            <div class="xray" id="xray">
-                <h1 class="xray-layer xray-skin">Mansueto<br>Paiva</h1>
-                <div class="xray-layer xray-bone mono" aria-hidden="true">
-                    <span>&lt;Mansueto</span><br><span>Paiva /&gt;</span>
-                </div>
-                <div class="xray-lens" aria-hidden="true"></div>
+            <div class="hero-photo" aria-hidden="true">
+                <span class="ring"></span>
+                <img src="img/mansueto.webp" alt="" width="356" height="356">
             </div>
 
-            <p class="hero-lead">Passei anos enxergando <em>por dentro</em> das pessoas.
-                Hoje construo sites e sistemas de ponta a ponta.</p>
-            <p class="hint mono" aria-hidden="true"><span class="hint-touch">Arraste o dedo</span><span
-                    class="hint-mouse">Passe o mouse</span> sobre o nome · role para ver os projetos ↓</p>
+            <div class="hero-text">
+                <p class="hero-brand"><span class="sf-icon" aria-hidden="true">&lt;/&gt;</span><span class="sf-word">Sites<i>.Flow</i></span><small>Soluções digitais</small></p>
+                <h1 class="hero-name" aria-label="Mansueto Paiva">
+                    <span class="line">Mansueto</span>
+                    <span class="line accent-text">Paiva</span>
+                </h1>
+                <ul class="facts">
+                    <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>27 anos</li>
+                    <li><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Fortaleza – CE</li>
+                    <li><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>Desenvolvedor Full Stack</li>
+                    <li><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></svg>Especialista em Design Responsivo</li>
+                    <li><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><circle cx="12" cy="10" r="2.5"/></svg>Experiência em processos administrativos</li>
+                </ul>
+                <div class="links">
+                    <a class="btn" href="#projetos">Ver projetos ↓</a>
+                    <a class="btn ghost" href="#contato">Falar comigo</a>
+                </div>
+            </div>
         </section>
 
         <!-- ============ PROJETOS ============ -->
         <div id="projetos" class="projects-intro">
             <p class="mono eyebrow">/projetos</p>
-            <h2>Coisas que eu<br><span class="outline">construí</span>.</h2>
+            <h2>Projetos que eu<br><span class="outline">construí</span>.</h2>
         </div>
 
         <!-- FitWay -->
@@ -210,29 +220,35 @@
             </div>
         </section>
 
-        <!-- ============ SOBRE ============ -->
+        <!-- ============ QUEM SOMOS ============ -->
         <section class="about" id="sobre">
-            <div class="about-photo reveal">
-                <img src="https://github.com/MansuetoPaiva/MansuetoPaiva/assets/133207241/a5e89925-8227-40fd-8bf6-0f51b334bba5"
-                    alt="Foto de Mansueto Paiva" loading="lazy">
-                <span class="scanline" aria-hidden="true"></span>
-            </div>
-            <div class="about-text">
-                <p class="mono eyebrow reveal">/sobre</p>
-                <h2 class="reveal">Da radiologia<br>ao <span class="accent">código</span>.</h2>
-                <p class="reveal">Sou <strong>Mansueto Paiva</strong>, técnico em radiologia. Troquei as imagens de raio-X pelo
-                    desenvolvimento web e hoje construo produtos completos: interface, API, banco de dados, pagamentos
-                    e integração com IA.</p>
-                <p class="reveal">Da área da saúde trouxe o cuidado com os detalhes, com quem vai usar o sistema e com
-                    os dados das pessoas.</p>
+            <p class="mono eyebrow reveal">/quem-somos</p>
+            <h2 class="reveal">Quem somos <span class="accent-text">nós</span></h2>
+            <p class="about-lead reveal">A <strong>Sites.Flow</strong> é o meu estúdio de soluções digitais. Eu desenho, programo e
+                publico sites e sistemas de ponta a ponta, do layout ao banco de dados.</p>
 
-                <ol class="timeline">
-                    <li class="reveal"><span class="mono">antes</span>Técnico em Radiologia</li>
-                    <li class="reveal"><span class="mono">início</span>HTML, CSS e JavaScript · Calculadora de IMC</li>
-                    <li class="reveal"><span class="mono">depois</span>React, TypeScript, Node.js e PostgreSQL</li>
-                    <li class="reveal"><span class="mono">hoje</span>FitWay e Hub Corretoras</li>
-                </ol>
+            <div class="glow-cards">
+                <article class="glow-card reveal">
+                    <span class="gc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M9 13l2 2M14.5 4.5c3-1.5 5-1.5 5-1.5s0 2-1.5 5l-6 6-4-4 6.5-5.5z"/><circle cx="15" cy="9" r="1.5"/></svg></span>
+                    <h3>Nossa história</h3>
+                    <p>A <b>Sites.Flow</b> nasceu da paixão por tecnologia e pela criação de soluções digitais que
+                        realmente funcionam. Começou com projetos pessoais, como os que você viu acima, que viraram a
+                        base de uma <b>jornada de evolução</b>.</p>
+                </article>
+                <article class="glow-card reveal">
+                    <span class="gc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/><path d="M12 12l8-8M17 4h3v3"/></svg></span>
+                    <h3>Nosso propósito</h3>
+                    <p>Ajudar empresas a transformar ideias em <b>soluções digitais profissionais e personalizadas</b>,
+                        que trazem mais praticidade, organização e, por consequência, resultados.</p>
+                </article>
             </div>
+
+            <ol class="timeline">
+                <li class="reveal"><span class="mono">antes</span>Técnico em Radiologia e rotina administrativa</li>
+                <li class="reveal"><span class="mono">início</span>HTML, CSS e JavaScript · Calculadora de IMC</li>
+                <li class="reveal"><span class="mono">depois</span>React, TypeScript, Node.js e PostgreSQL</li>
+                <li class="reveal"><span class="mono">hoje</span>Sites.Flow · FitWay e Hub Corretoras</li>
+            </ol>
         </section>
 
         <div class="marquee" aria-label="Tecnologias">
@@ -245,21 +261,22 @@
         <!-- ============ CONTATO ============ -->
         <section class="contact" id="contato">
             <p class="mono eyebrow reveal">/contato</p>
-            <h2 class="reveal">Bora construir<br>o <span class="accent">próximo</span>?</h2>
+            <h2 class="reveal">Precisa de um <span class="accent-text">site</span>?</h2>
+            <p class="about-lead reveal">Fale com a Sites.Flow e vamos transformar a sua ideia em algo que funciona.</p>
             <ul class="socials">
                 <li class="reveal"><a href="https://www.linkedin.com/in/mansueto-paiva-692463264/" target="_blank"
                         rel="noopener noreferrer"><span>LinkedIn</span><i>↗</i></a></li>
                 <li class="reveal"><a href="https://github.com/MansuetoPaiva" target="_blank"
                         rel="noopener noreferrer"><span>GitHub</span><i>↗</i></a></li>
                 <li class="reveal"><a href="https://www.instagram.com/sites.flow/" target="_blank"
-                        rel="noopener noreferrer"><span>Instagram</span><i>↗</i></a></li>
+                        rel="noopener noreferrer"><span>Instagram · @sites.flow</span><i>↗</i></a></li>
                 <li class="reveal"><a href="https://www.facebook.com/Mansueto.paiva1" target="_blank"
                         rel="noopener noreferrer"><span>Facebook</span><i>↗</i></a></li>
             </ul>
         </section>
     </main>
 
-    <footer class="footer mono">© <span id="ano">2026</span> Mansueto Paiva · da radiologia ao código</footer>
+    <footer class="footer mono">© <span id="ano">2026</span> Sites.Flow · Mansueto Paiva · Fortaleza – CE</footer>
 
     <script src="js/main.js" defer></script>
 </body>

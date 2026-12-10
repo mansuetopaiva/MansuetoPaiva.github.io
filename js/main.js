@@ -5,34 +5,6 @@
 
     document.getElementById('ano').textContent = new Date().getFullYear();
 
-    /* ---------- Raio-X no nome ---------- */
-    const xray = document.getElementById('xray');
-    let ultimoToque = 0;
-
-    function moverLente(x, y) {
-        const r = xray.getBoundingClientRect();
-        xray.style.setProperty('--mx', `${x - r.left}px`);
-        xray.style.setProperty('--my', `${y - r.top}px`);
-        ultimoToque = performance.now();
-    }
-
-    xray.addEventListener('pointermove', e => moverLente(e.clientX, e.clientY));
-    xray.addEventListener('pointerdown', e => moverLente(e.clientX, e.clientY));
-
-    // Sem interação, a lente passeia sozinha pelo nome
-    function passear(t) {
-        if (performance.now() - ultimoToque > 2500) {
-            const r = xray.getBoundingClientRect();
-            const s = reduz ? 0 : t / 1000;
-            const x = r.width * (0.5 + 0.38 * Math.sin(s * 0.7));
-            const y = r.height * (0.5 + 0.3 * Math.sin(s * 1.3));
-            xray.style.setProperty('--mx', `${x}px`);
-            xray.style.setProperty('--my', `${y}px`);
-        }
-        if (!reduz) requestAnimationFrame(passear);
-    }
-    requestAnimationFrame(passear);
-
     /* ---------- Cenas dos projetos ---------- */
     const cenas = [...document.querySelectorAll('.scene')].map(el => ({
         el,

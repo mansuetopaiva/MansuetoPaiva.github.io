@@ -1013,35 +1013,132 @@ a {
     padding: 18vh clamp(18px, 6vw, 90px) 10vh;
 }
 
-.socials {
+.contact-cards {
     list-style: none;
-    margin-top: 48px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 16px;
+    margin-top: 40px;
 }
 
-.socials a {
+.cc {
+    --c: var(--accent);
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 22px 4px;
-    border-bottom: 1px solid var(--line);
+    gap: 16px;
+    height: 100%;
+    padding: 20px;
+    border-radius: 22px;
     text-decoration: none;
-    font-size: clamp(1.5rem, 5vw, 3rem);
+    border: 1.5px solid color-mix(in srgb, var(--c) 55%, transparent);
+    background: linear-gradient(160deg, color-mix(in srgb, var(--c) 14%, transparent), rgba(4, 11, 36, .35));
+    transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+
+.cc:hover,
+.cc:focus-visible {
+    transform: translateY(-4px);
+    border-color: var(--c);
+    box-shadow: 0 0 28px color-mix(in srgb, var(--c) 45%, transparent);
+}
+
+.cc-insta {
+    --c: #ff4fa3;
+}
+
+.cc-whats {
+    --c: #25d366;
+}
+
+.cc-mail {
+    --c: #22e3ff;
+}
+
+.cc-icon {
+    flex: none;
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    background: color-mix(in srgb, var(--c) 18%, #040b24);
+    border: 1.5px solid var(--c);
+    box-shadow: 0 0 16px color-mix(in srgb, var(--c) 50%, transparent);
+}
+
+.cc-insta .cc-icon {
+    background: linear-gradient(45deg, #feda75, #fa7e1e 25%, #d62976 55%, #962fbf 80%, #4f5bd5);
+    border-color: transparent;
+}
+
+.cc-icon svg {
+    width: 28px;
+    height: 28px;
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.cc-whats .cc-icon svg,
+.cc-mail .cc-icon svg {
+    stroke: var(--c);
+}
+
+.cc-icon .fill {
+    fill: currentColor;
+    stroke: none;
+}
+
+.cc-insta .cc-icon {
+    color: #fff;
+}
+
+.cc-whats .cc-icon {
+    color: #25d366;
+}
+
+.cc-text {
+    min-width: 0;
+}
+
+.cc-text b {
+    display: block;
+    font-size: 1.25rem;
+}
+
+.cc-text small {
+    display: block;
+    color: var(--muted);
+    font-size: clamp(.8rem, 3.6vw, .95rem);
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 400px) {
+    .cc {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .cc-icon {
+        width: 48px;
+        height: 48px;
+    }
+}
+
+.more-links {
+    margin-top: 28px;
+    color: var(--muted);
+}
+
+.more-links a {
+    color: var(--fg);
     font-weight: 600;
-    transition: padding .3s, color .3s;
 }
 
-.socials a:hover {
+.more-links a:hover {
     color: var(--accent);
-    padding-left: 18px;
-}
-
-.socials i {
-    font-style: normal;
-    transition: transform .3s;
-}
-
-.socials a:hover i {
-    transform: rotate(45deg);
 }
 
 .footer {
